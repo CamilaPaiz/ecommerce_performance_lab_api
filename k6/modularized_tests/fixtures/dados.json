@@ -1,0 +1,45 @@
+[
+    {
+  "name": "Notebook Pro",
+  "description": "Notebook para uso profissional",
+  "categoryId": 2,
+  "price": 3000.9,
+  "stock": 110
+},
+{
+  "name": "Notebook Gamer",
+  "description": "Notebook para jogos",
+  "categoryId": 2,
+  "price": 5000.9,
+  "stock": 50
+},
+
+{
+  "name": "Smartphone X",
+  "description": "Smartphone de última geração",
+  "categoryId": 1,
+  "price": 2000.5,
+  "stock": 200
+},
+{
+  "name": "Smartphone Y",
+  "description": "Smartphone intermediário",
+  "categoryId": 1,
+  "price": 1500.0,
+  "stock": 300
+},
+{
+  "name": "Tablet A",
+  "description": "Tablet para uso diário",
+  "categoryId": 3,
+  "price": 1200.0,
+  "stock": 80
+},
+{
+  "name": "Tablet B",
+  "description": "Tablet avançado para profissionais",
+  "categoryId": 3,
+  "price": 2500.0,
+  "stock": 40
+}
+]
